@@ -74,9 +74,9 @@ Wi-Fiや通信速度の安定した環境で再度お試しください。
 
 ## マップ
 
-### Q. マップでサークルをタップしても反応しないのですが？
+### Q. マップでサークルをクリックしても反応しないのですが？
 **A.** サークルが小さく表示されている場合は、うまく選択できないことがあります。
-マップを拡大してから、サークル付近をもう一度タップしてみてください。
+マップを拡大してから、サークル付近をもう一度クリックしてみてください。
 
 ### Q. マップが真っ白になる・一部が消えることがあるのですが？
 **A.** 画面の表示位置がズームしすぎている場合や、描画が乱れた場合に起こります。
@@ -114,8 +114,18 @@ Wi-Fiや通信速度の安定した環境で再度お試しください。
 ### Q. キーボードショートカットはありますか？
 **A.** はい。以下の画像をご参照ください。
 
+#### グリッド表示
+
 <div style="text-align: center; margin: 2em 0; justify-content: center; display: flex;">
   <a href="/circleScope/assets/images/shortcut-01-list.png" class="image-popup">
-    <img src="/circleScope/assets/images/shortcut-01-list.png" alt="ショートカット TOP" style="width: 100%; height: auto;">
+    <img src="/circleScope/assets/images/shortcut-01-list.png" alt="ショートカット（グリッド表示）" style="width: 100%; height: auto;">
+  </a>
+</div>
+
+#### デッキ表示
+
+<div style="text-align: center; margin: 2em 0; justify-content: center; display: flex;">
+  <a href="/circleScope/assets/images/shortcut-02-deck.png" class="image-popup">
+    <img src="/circleScope/assets/images/shortcut-02-deck.png" alt="ショートカット（デッキ表示）" style="width: 100%; height: auto;">
   </a>
 </div>

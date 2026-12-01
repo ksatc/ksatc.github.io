@@ -4,15 +4,15 @@ author_profile: false
 read_time: false
 comments: false
 title: CircleScope – コミケWebカタログ閲覧支援アプリ（macOS）
-description: CircleScope は、コミックマーケット Webカタログのサークルチェックを Mac で快適に行うためのカタログ閲覧支援アプリです。C108向け・BOOTHで配布中。
+description: CircleScopeは、コミックマーケットWebカタログのサークルチェックから自分だけの地図づくりまで、Macで快適に行えるカタログ閲覧支援アプリです。C109向け・BOOTHにて配布予定（準備中）。
 ---
 
-# CircleScope for C108
-コミケ Webカタログを、**Macの大きな画面でサクサク整理したい人向け**のカタログアプリです。
-対応イベントは**コミックマーケット 108（C108）専用**。価格は**500円（税込）**、BOOTH にて配布中です。
+# CircleScope for C109
+コミケWebカタログを、**Macの大きな画面でサクサク整理したい人向け**のカタログアプリです。
+対応イベントは**コミックマーケット109（C109）専用**。現在、BOOTHでの配布に向けて準備中です。
 
 <div class="buttons">
-  <a class="btn primary" href="https://linelab.booth.pm/items/8572972">BOOTHで購入する</a>
+  <span class="btn primary btn--disabled" aria-disabled="true">近日公開（準備中）</span>
   <a class="btn" href="#features">機能一覧を見る</a>
 </div>
 
@@ -27,12 +27,14 @@ description: CircleScope は、コミックマーケット Webカタログのサ
 ## このアプリでできること {#features}
 
 CircleScopeは、**WebカタログGold(有料会員)向け**のカタログアプリです。
-基本的な「カタログ機能」に絞って、Macでのチェック作業を快適にすることに特化しています。
+サークルチェックから自分だけの地図づくりまで、コミケの事前準備をMacの大画面で快適にこなせます。
 
 - ✅ **サークル一覧の高速表示**
   - Webカタログと同等のサークル情報を、Macアプリで表示
 - ✅ **お気に入り登録 & 絞り込み**
   - 気になるサークルを「お気に入り」にして一覧で確認
+- ✅ **自分だけの地図画像を作成**
+  - お気に入りサークルを会場の配置図の上に自由に並べて、オリジナルの地図画像を作成・書き出し
 - ✅ **サークルのリンクへワンクリックでジャンプ**
   - Twitter/X、Pixiv、公式サイトなどをブラウザで即オープン
 - ✅ **Macの大画面に最適化されたレイアウト**
@@ -83,7 +85,7 @@ CircleScopeは、**WebカタログGold(有料会員)向け**のカタログア�
     <a href="/circleScope/assets/images/screenshot-01-list.png" class="image-popup">
       <img src="/circleScope/assets/images/screenshot-01-list.png" alt="CircleScope サークル一覧画面">
     </a>
-    <figcaption>サークル一覧＋詳細を1画面で。配置図から気になるサークルをすぐチェック</figcaption>
+    <figcaption>サークル一覧＋詳細を1画面で。サークルカットを眺めながら気になるサークルをすぐチェック</figcaption>
   </figure>
   <figure>
     <a href="/circleScope/assets/images/screenshot-02-deck.png" class="image-popup">
@@ -104,10 +106,10 @@ CircleScopeは、**WebカタログGold(有料会員)向け**のカタログア�
     <figcaption>会場マップとジャンルの色分けで配置を確認</figcaption>
   </figure>
   <figure>
-    <a href="/circleScope/assets/images/screenshot-05-search.png" class="image-popup">
-      <img src="/circleScope/assets/images/screenshot-05-search.png" alt="CircleScope 検索画面">
+    <a href="/circleScope/assets/images/screenshot-06-mapmaker.png" class="image-popup">
+      <img src="/circleScope/assets/images/screenshot-06-mapmaker.png" alt="CircleScope 地図作成ウインドウ">
     </a>
-    <figcaption>キーワード検索で目的のサークルへ。通販リンクもまとめて表示</figcaption>
+    <figcaption>地図作成ウインドウで、お気に入りサークルを配置図の上に並べて自分だけの地図に</figcaption>
   </figure>
 </div>
 
@@ -119,22 +121,24 @@ CircleScopeは、**WebカタログGold(有料会員)向け**のカタログア�
 - Webカタログをスマホやタブレットで見ていると、**一覧性が足りない**と感じる
 - 自宅やホテルでの事前チェックを、**Macで一気にやりたい**
 - iPad版CircleMap/過去のカタログアプリを使っていて、**Mac用も欲しかった**
+- 当日まわる順番を地図にまとめて、**Macで印刷・共有したい**
 
 ---
 
 ## 対応イベント
 
-- コミックマーケット108（C108）専用
+- コミックマーケット109（C109）専用
+- C108版はこちら：[CircleScope for C108](/circleScope/c108/)
 - C107版はこちら：[CircleScope for C107](/circleScope/c107/)（**無料でお試しいただけます**）
 
 ---
 
 ## 価格・配布ストア
 
-- 価格：**500円（税込）**
-- 配布：[BOOTHで購入する](https://linelab.booth.pm/items/8572972)
+- 価格：**準備中**
+- 配布：**BOOTH**（準備中）
 
-無料の [CircleScope for C107](/circleScope/c107/) で先に操作感を試すこともできます。
+無料の[CircleScope for C107](/circleScope/c107/)で先に操作感を試すこともできます。
 
 ---
 
@@ -149,8 +153,8 @@ CircleScopeは、**WebカタログGold(有料会員)向け**のカタログア�
 
 ## 動作環境
 
-- 対応OS：**macOS 26 (Tahoe)以降**
-- 対応スペック：**M1 以降**
+- 対応OS：**macOS 27以降**
+- 対応スペック：**M1以降**
 - ネットワーク：初回セットアップ時に数百MB程度のカタログデータをダウンロードします
 - ディスク空き容量：1GB以上を推奨
 
@@ -159,26 +163,27 @@ CircleScopeは、**WebカタログGold(有料会員)向け**のカタログア�
 ## 使い方（ざっくり）
 
 1. アプリを起動し、案内に従って**Circle.msアカウントでログイン**
-2. **C108のカタログデータをダウンロード**
+2. **C109のカタログデータをダウンロード**
 3. サークル一覧や検索画面を開いて、**気になるサークルをチェック**
 
 イベント前の準備として、
 - 気になるサークルをお気に入り登録
 - メモ欄に新刊情報などを書き込む
 - お気に入りをCircle.msへ連携する
+- お気に入りサークルを並べて自分用の地図を作る
 …といった使い方を想定しています。
 
 ---
 
 ## iPadならこちら
 
-iPadでコミケの地図を作るなら [CircleMap2](/circlemap2/) がおすすめ。チェックしたサークルを自由にレイアウトして、印刷しやすい見やすい地図が作れます。
+Macでの地図づくりはCircleScopeで、iPadで作るなら[CircleMap2](/circlemap2/)がおすすめ。チェックしたサークルを自由にレイアウトして、印刷しやすい見やすい地図が作れます。
 
 ---
 
 ## お問い合わせ
 
-操作方法で困ったときは [よくある質問（FAQ）](/circleScope/faq/) もご覧ください。
+操作方法で困ったときは[よくある質問（FAQ）](/circleScope/faq/)もご覧ください。
 
 バグ報告・要望・質問などは、以下からお気軽にどうぞ。
  - X（旧Twitter）：[@circlecheckapp](https://twitter.com/circlecheckapp)

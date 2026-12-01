@@ -55,8 +55,8 @@ CircleScope は、**WebカタログGold(有料会員)向け**のカタログア�
 ## 対応イベント
 
 - コミックマーケット107（C107）専用
-- C108版はこちら：[CircleScope for C108](/circleScope/)
-- C109以降のイベントについては、**別アプリとして提供予定**です
+- 最新版はこちら：[CircleScope 最新版](/circleScope/)
+- C108版はこちら：[CircleScope for C108](/circleScope/c108/)
 
 ---
 
