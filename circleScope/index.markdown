@@ -11,8 +11,34 @@ description: CircleScopeは、コミックマーケットWebカタログのサ�
 コミケWebカタログを、**Macの大きな画面でサクサク整理したい人向け**のカタログアプリです。
 対応イベントは**コミックマーケット109（C109）専用**。価格は**500円（税込）**、BOOTHにて配布中です。
 
-<div class="buttons">
-  <a class="btn primary" href="https://linelab.booth.pm/items/9242232">BOOTHで購入する</a>
+<style>
+  .btn-store {
+    display: inline-block;
+    padding: 0.8em 2em;
+    border-radius: 999px;
+    background-color: #fc4d50;
+    color: #fff !important;
+    font-size: 1.1em;
+    font-weight: bold;
+    text-decoration: none !important;
+    box-shadow: 0 4px 12px rgba(252, 77, 80, 0.35);
+    transition: background-color 0.2s, transform 0.2s;
+  }
+  .btn-store:hover {
+    background-color: #e03d40;
+    transform: translateY(-1px);
+  }
+  .store-cta {
+    margin: 1.5em 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1em;
+  }
+</style>
+
+<div class="store-cta">
+  <a class="btn-store" href="https://linelab.booth.pm/items/9242232">BOOTHで購入する（500円）</a>
   <a class="btn" href="#features">機能一覧を見る</a>
 </div>
 
@@ -136,7 +162,11 @@ CircleScopeは、**WebカタログGold(有料会員)向け**のカタログア�
 ## 価格・配布ストア
 
 - 価格：**500円（税込）**
-- 配布：[BOOTHで購入する](https://linelab.booth.pm/items/9242232)
+- 配布：**BOOTH**
+
+<div class="store-cta">
+  <a class="btn-store" href="https://linelab.booth.pm/items/9242232">BOOTHで購入する</a>
+</div>
 
 無料の[CircleScope for C107](/circleScope/c107/)で先に操作感を試すこともできます。
 
