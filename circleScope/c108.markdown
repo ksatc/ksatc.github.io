@@ -67,6 +67,7 @@ CircleScopeは、**WebカタログGold(有料会員)向け**のカタログア�
   }
   .screenshots figcaption {
     margin-top: 0.6em;
+    font-family: inherit;
     font-size: 0.9em;
     color: var(--text-color, #555);
     text-align: center;
