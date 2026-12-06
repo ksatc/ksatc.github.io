@@ -14,11 +14,11 @@ description: CircleScopeは、コミックマーケットWebカタログのサ�
 <style>
   .btn-store {
     display: inline-block;
-    padding: 0.8em 2em;
+    padding: 0.6em 1.6em;
     border-radius: 999px;
     background-color: #fc4d50;
     color: #fff !important;
-    font-size: 1.1em;
+    font-size: 0.95em;
     font-weight: bold;
     text-decoration: none !important;
     box-shadow: 0 4px 12px rgba(252, 77, 80, 0.35);
