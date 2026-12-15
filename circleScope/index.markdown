@@ -156,7 +156,7 @@ CircleScopeは、**WebカタログGold(有料会員)向け**のカタログア�
 
 - コミックマーケット109（C109）専用
 - C108版はこちら：[CircleScope for C108](/circleScope/c108/)
-- C107版はこちら：[CircleScope for C107](/circleScope/c107/)（**無料でお試しいただけます**）
+- C107版はこちら：[CircleScope for C107](/circleScope/c107/)
 
 ---
 
@@ -169,7 +169,7 @@ CircleScopeは、**WebカタログGold(有料会員)向け**のカタログア�
   <a class="btn-store" href="https://linelab.booth.pm/items/9242232">BOOTHで購入する</a>
 </div>
 
-無料の[CircleScope for C107](/circleScope/c107/)で先に操作感を試すこともできます。
+体験版：C109版と同じ作りのC108版を、BOOTHで無料配布しています。操作感を試してから購入できます。
 
 ---
 
